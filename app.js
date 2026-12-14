@@ -8,8 +8,8 @@
 
 // HU-01: solo existen dos usuarios, uno por rol
 const USUARIOS = [
-  { usuario: 'gerente',   clave: 'gerente123',   nombre: 'Gerente',   rol: 'gerente' },
-  { usuario: 'asistente', clave: 'asistente123', nombre: 'Asistente', rol: 'asistente' },
+  { usuario: 'admin',   clave: '1234',       nombre: 'Administrador', rol: 'asistente' },
+  { usuario: 'gerente', clave: 'gerente123', nombre: 'Gerente',       rol: 'gerente' },
 ];
 
 const CLAVE_PAGOS = 'cp_pagos';

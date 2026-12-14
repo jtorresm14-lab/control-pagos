@@ -490,7 +490,7 @@ function renderLista() {
   $('#tabla-pagos tbody').innerHTML = visibles.map(filaPago).join('');
   $('#tabla-pagos').hidden = visibles.length === 0;
 
-  const vacio = $('#lista-vacia');
+  const MP_API = 'https://control-pagos-api.vercel.app/api';
   vacio.hidden = visibles.length > 0;
   vacio.textContent = delMes.length
     ? `No hay pagos en estado "${vista.filtro}" en este mes`
